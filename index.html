@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>星织结社 | Hoshiori Covenant</title>
+  <meta name="description" content="星织结社是一个独立同人创作社团。">
+  <meta name="theme-color" content="#17133c">
+  <link rel="canonical" href="https://hoshiori.org/">
+  <link rel="icon" href="assets/starwing.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="scene.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <img class="art" src="assets/sky.webp" alt="" fetchpriority="high">
+  <div class="shade"></div>
+  <canvas aria-hidden="true"></canvas>
+  <header>
+    <a class="logo" href="#home"><img src="assets/hoshiori.svg" alt="星织结社 Hoshiori Covenant"></a>
+    <nav aria-label="导航">
+      <a href="#home" aria-current="page" data-i="home">首页</a>
+      <a href="#about" data-i="about">关于我们</a>
+      <a href="#works" data-i="works">创作方向</a>
+    </nav>
+    <div class="languages">
+      <button id="lang" aria-expanded="false" aria-controls="choices" aria-label="切换语言">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>
+        <span>简体中文</span>
+        <svg class="chevron" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg>
+      </button>
+      <div id="choices" hidden>
+        <button lang="zh-Hans" aria-pressed="true">简体中文</button>
+        <button lang="zh-Hant">繁體中文</button>
+        <button lang="en">English</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="content">
+      <div class="eyebrow" aria-hidden="true">
+        <svg viewBox="0 0 80 20">
+          <g id="star-rule">
+            <path fill="currentColor" stroke="none" d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z"/>
+            <path d="M24 10h55" stroke-width="1"/>
+          </g>
+        </svg>
+        <span>Hoshiori Covenant</span>
+        <svg viewBox="0 0 80 20"><use href="#star-rule" transform="translate(80 0) scale(-1 1)"/></svg>
+      </div>
+      <section id="home">
+        <h1><span data-i="line1">纺星为线，</span><span data-i="line2">织梦成境。</span></h1>
+        <p class="tag" data-i="tag" lang="en">Spinning stars, weaving worlds.</p>
+      </section>
+      <section id="about" hidden>
+        <h2 data-i="about">关于我们</h2>
+        <p data-i="intro">请输入文本：</p>
+        <p data-i="name">请输入文本</p>
+      </section>
+      <section id="works" hidden>
+        <h2 data-i="works">创作方向</h2>
+        <dl>
+          <dt>Minecraft</dt><dd data-i="build">请输入文本：</dd>
+          <dt data-i="open">开源开发</dt><dd data-i="dev">请输入文本：</dd>
+          <dt data-i="art">请输入文本：</dt><dd data-i="story">请输入文本：</dd>
+        </dl>
+      </section>
+      <div class="social">
+        <a href="https://space.bilibili.com/3546901576157210" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" stroke-width="2.2"><rect x="2" y="6" width="20" height="15.5" rx="4.6"/><path d="m6 2 4 4m8-4-4 4m-6 6v3m8-3v3"/></svg>Bilibili
+        </a>
+        <a href="https://github.com/Hoshiori-Covenant" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6A11.7 11.7 0 0 0 8.3 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.2-3.1 0 0 1-.4 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.6 3.2-1.2 3.2-1.2.7 1.6.3 2.8.2 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></svg>GitHub
+        </a>
+        <a href="https://www.youtube.com/@HoshioriCovenant" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24"><path stroke="none" fill="currentColor" fill-rule="evenodd" d="M12 4C1 4 .5 4.3.5 12S1 20 12 20s11.5-.3 11.5-8S23 4 12 4ZM10 8.5l6 3.5-6 3.5Z"/></svg>YouTube
+        </a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <small>© 2026 Hoshiori Covenant</small>
+    <div class="controls">
+      <button id="motion" aria-pressed="true" aria-label="飘落特效">
+        <svg viewBox="0 0 24 24"><path d="M10 4Q11 12 18 13Q11 14 10 22Q9 14 2 13Q9 12 10 4ZM19 2v6m-3-3h6m-3 13v4m-2-2h4"/></svg>
+      </button>
+      <button id="focus" aria-pressed="false" aria-label="欣赏插画">
+        <svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+      </button>
+    </div>
+  </footer>
+</body>
+</html>
